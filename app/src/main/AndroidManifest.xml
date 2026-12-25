@@ -27,6 +27,15 @@
             android:exported="false"
             android:noHistory="true" />
 
+        <!--
+            PlayerActivity is also noHistory: once a score has been submitted the game cannot be
+            replayed by pressing back, so back from the leaderboard returns to MainActivity.
+        -->
+        <activity
+            android:name=".PlayerActivity"
+            android:exported="false"
+            android:noHistory="true" />
+
     </application>
 
 </manifest>
