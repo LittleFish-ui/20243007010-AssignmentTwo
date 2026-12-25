@@ -17,6 +17,16 @@
             </intent-filter>
         </activity>
 
+        <!--
+            GameActivity is removed from the back stack as soon as the user leaves it
+            (android:noHistory="true"), so the back button always returns to MainActivity,
+            as shown in the UML state diagram.
+        -->
+        <activity
+            android:name=".GameActivity"
+            android:exported="false"
+            android:noHistory="true" />
+
     </application>
 
 </manifest>
